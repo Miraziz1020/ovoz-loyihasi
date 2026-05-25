@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Text to Voice — MARS alfarruq</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <span class="site-title">text to vpice MARS alfarruq</span>
+  </header>
+
+  <main class="stage">
+    <div class="card">
+      <h1 class="card-title">Text-to-Voice</h1>
+
+      <textarea
+        id="textInput"
+        class="text-input"
+        placeholder="Matnni kiriting..."
+        rows="6"
+        spellcheck="false"
+      ></textarea>
+
+      <select id="voiceSelect" class="voice-select">
+        <!-- Populated by JS -->
+      </select>
+
+      <button id="speakBtn" class="speak-btn">
+        <span class="btn-label">Ovoz chiqarish</span>
+        <span class="btn-ripple"></span>
+      </button>
+
+      <p id="statusMsg" class="status-msg" aria-live="polite"></p>
+    </div>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
